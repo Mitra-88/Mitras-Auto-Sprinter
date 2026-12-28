@@ -40,7 +40,7 @@ jobs:
           java-version: '25'
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@d4925fdcd79863abcdb17735aece0b9f1d24fbe4
+        uses: gradle/actions/setup-gradle@c381562cae49c5de3d32504e16118add09c3caa8
 
       - name: Read metadata
         id: meta
